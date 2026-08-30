@@ -1,0 +1,26 @@
+{
+  "name": "visual-editor-render-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Off-device video export for Visual Editor via @remotion/lambda",
+  "type": "module",
+  "scripts": {
+    "deploy:function": "remotion lambda functions deploy",
+    "deploy:site": "remotion lambda sites create src/render-app.tsx serve-public/visual-editor",
+    "serve": "tsx src/server.ts",
+    "render": "tsx scripts/render.ts"
+  },
+  "dependencies": {
+    "@remotion/lambda": "4.0.513",
+    "@remotion/cli": "4.0.513",
+    "remotion": "4.0.513",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "tsx": "^4.19.2",
+    "typescript": "5.9.3"
+  }
+}
