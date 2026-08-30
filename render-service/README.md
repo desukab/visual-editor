@@ -28,6 +28,17 @@ into a finished 9:16 `.mp4`, then returns the file to the app.
 
 ## Deploy
 
+**One command** (automates install + function deploy + site create, then prints the env vars):
+
+```bash
+export REMOTION_AUTH_TOKEN=<your-remotion-license-token>   # required for SSR/Lambda
+aws configure                                               # or export your AWS keys
+./deploy.sh                                                 # add --serve to also run the HTTP service
+./deploy.sh --region eu-west-1                              # pick a region
+```
+
+Or do it manually:
+
 ```bash
 npm install
 
